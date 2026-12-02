@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunny Poultry Farm Pakistan</title>
+<style>
+:root{--green:#176b3a;--gold:#f3b51b;--ink:#203027;--cream:#fffaf0}
+*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f7faf6;color:var(--ink);line-height:1.7}
+header{background:linear-gradient(120deg,#104d2b,#23834b);color:white;padding:22px 6%;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{font-size:24px;font-weight:bold}.brand small{display:block;font-size:13px;font-weight:normal;color:#ffe59a}
+nav a{color:white;text-decoration:none;margin:0 9px;font-size:14px}
+.hero{padding:65px 7%;background:linear-gradient(90deg,rgba(7,48,25,.88),rgba(7,48,25,.48)),url('https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=1600&q=80') center/cover;color:white}
+.hero h1{font-size:clamp(30px,5vw,52px);margin:0 0 12px}.hero p{max-width:620px}.btn{display:inline-block;background:var(--gold);color:#25200e;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:bold;border:0;cursor:pointer}
+section{padding:42px 6%;max-width:1200px;margin:auto}.heading{text-align:center;margin-bottom:25px}.heading h2{color:var(--green);margin-bottom:4px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}.card{background:white;border-radius:14px;padding:20px;box-shadow:0 5px 20px #173c2510;border:1px solid #e5eee7}.card h3{color:var(--green);margin-top:0}.price{font-size:24px;font-weight:bold;color:#a46e00}
+form{display:grid;gap:12px;max-width:650px;margin:auto;background:white;padding:22px;border-radius:14px;box-shadow:0 5px 20px #173c2510}
+input,select,textarea{width:100%;padding:12px;border:1px solid #ccd9cf;border-radius:8px;font:inherit}label{font-weight:bold}
+.paygrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+.notice{background:#fff4d6;border-right:4px solid var(--gold);padding:12px;border-radius:8px}
+footer{text-align:center;background:#103d25;color:white;padding:25px}
+@media(max-width:600px){header{justify-content:center;text-align:center}.hero{padding:45px 6%}nav{width:100%}}
+</style></head>
+<body>
+<header><div class="brand">Sunny Poultry Farm Pakistan<small>معیاری پولٹری، قابلِ اعتماد خدمت</small></div>
+<nav><a href="#packages">چکن پیکجز</a><a href="#eggs">انڈے</a><a href="#order">آرڈر</a><a href="#payment">ادائیگی</a></nav></header>
+<div class="hero"><h1>آپ کے اعتماد کا نام</h1><p>چکن اور تازہ انڈوں کے آرڈر کے لیے Sunny Poultry Farm Pakistan سے رابطہ کریں۔ اپنی ضرورت کے مطابق پیکج منتخب کریں۔</p><a class="btn" href="#order">آرڈر دیں</a></div>
+<section id="packages"><div class="heading"><h2>چکن پیکجز</h2><p>اپنی ضرورت کے مطابق پیکج منتخب کریں</p></div><div class="cards">
+<div class="card"><h3>1 چکن</h3><div class="price">500 روپے</div></div>
+<div class="card"><h3>10 چکن</h3><div class="price">5,000 روپے</div></div>
+<div class="card"><h3>100 چکن</h3><div class="price">50,000 روپے</div></div>
+<div class="card"><h3>1,000 چکن</h3><div class="price">500,000 روپے</div></div>
+</div></section>
+<section id="eggs"><div class="heading"><h2>انڈوں کے نرخ</h2><p>فی انڈہ</p></div><div class="cards">
+<div class="card"><h3>آپشن 1</h3><div class="price">30 روپے</div></div><div class="card"><h3>آپشن 2</h3><div class="price">35 روپے</div></div><div class="card"><h3>آپشن 3</h3><div class="price">40 روپے</div></div></div></section>
+<section id="order"><div class="heading"><h2>آرڈر کی درخواست</h2><p>اپنی تفصیل درج کریں؛ آرڈر WhatsApp پر بھیجیں</p></div>
+<form id="orderForm"><label>آپ کا نام</label><input id="customer" required placeholder="نام لکھیں"><label>موبائل نمبر</label><input id="phone" required placeholder="03xxxxxxxxx"><label>آرڈر کی قسم</label><select id="kind"><option>چکن</option><option>انڈے</option></select><label>مقدار / پیکج</label><input id="qty" required placeholder="مثلاً 10 چکن یا 30 انڈے"><label>پتہ یا اضافی تفصیل</label><textarea id="details" rows="3"></textarea><button class="btn" type="submit">WhatsApp پر آرڈر بھیجیں</button></form></section>
+<section id="payment"><div class="heading"><h2>ادائیگی کے طریقے</h2><p>اکاؤنٹ کی تفصیل فارم/آرڈر کی تصدیق کے وقت فراہم کی جائے گی</p></div><div class="paygrid">
+<div class="card"><h3>Easypaisa</h3><label>اکاؤنٹ ہولڈر کا نام</label><input placeholder="یہاں نام درج کریں"><label>نمبر</label><input placeholder="یہاں نمبر درج کریں"></div>
+<div class="card"><h3>JazzCash</h3><label>اکاؤنٹ ہولڈر کا نام</label><input placeholder="یہاں نام درج کریں"><label>نمبر</label><input placeholder="یہاں نمبر درج کریں"></div></div>
+<p class="notice">نوٹ: یہ ابتدائی ڈیزائن ہے۔ ادائیگی کی تصدیق، رسید اپلوڈ، کسٹمر لاگ اِن اور محفوظ ایڈمن پینل ابھی منسلک نہیں ہیں۔</p></section>
+<footer><strong>Sunny Poultry Farm Pakistan</strong><br>WhatsApp: +92 301 5423936<br><small>© 2026 All rights reserved</small></footer>
+<script>
+document.getElementById('orderForm').addEventListener('submit',function(e){e.preventDefault();
+const msg=`السلام علیکم، مجھے آرڈر دینا ہے۔%0Aنام: ${encodeURIComponent(customer.value)}%0Aموبائل: ${encodeURIComponent(phone.value)}%0Aقسم: ${encodeURIComponent(kind.value)}%0Aمقدار: ${encodeURIComponent(qty.value)}%0Aتفصیل: ${encodeURIComponent(details.value)}`;
+window.open('https://wa.me/923015423936?text='+msg,'_blank');});
+</script></body></html>
